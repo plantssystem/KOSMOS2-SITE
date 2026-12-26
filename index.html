@@ -170,7 +170,7 @@ footer a:hover{color:var(--accent)}
     <div class="stats mono">
       <div><b>12</b><small>BROWSER APPS</small></div>
       <div><b>9</b><small>PS VITA APPS</small></div>
-      <div><b>8</b><small>LINUX APP / VST</small></div>
+      <div><b>9</b><small>LINUX APP / VST</small></div>
     </div>
   </div>
 </header>
@@ -449,7 +449,7 @@ footer a:hover{color:var(--accent)}
     <!-- TIDEGLASS -->
     <article class="card reveal" style="--c:#5ee6ff;--c2:#a47cff">
       <div class="art">
-        <span class="badge mono">BROWSER · MIDI</span>
+        <span class="badge mono">BROWSER · LINUX · MIDI</span>
         <svg viewBox="0 0 330 150" preserveAspectRatio="none" fill="none" stroke="#5ee6ff" stroke-opacity=".75">
           <path d="M165 18 L232 108 L165 134 L98 108 Z M165 18 L165 134"/>
           <path d="M98 108 L165 88 L232 108" stroke="#a47cff" stroke-opacity=".5"/>
@@ -875,8 +875,31 @@ footer a:hover{color:var(--accent)}
         </div>
       </div>
     </article>
+
+    <!-- TIDEGLASS (Linux) -->
+    <article class="card reveal" style="--c:#5ee6ff;--c2:#a47cff">
+      <div class="art">
+        <span class="badge mono">LINUX · APPIMAGE</span>
+        <svg viewBox="0 0 330 150" preserveAspectRatio="none" fill="none" stroke="#5ee6ff" stroke-opacity=".75">
+          <path d="M165 18 L232 108 L165 134 L98 108 Z M165 18 L165 134"/>
+          <path d="M98 108 L165 88 L232 108" stroke="#a47cff" stroke-opacity=".5"/>
+          <path d="M12 82 L34 62 L56 100 L78 70 L100 92 L122 56 L144 104 L166 64 L188 96 L210 72 L232 90 L254 60 L276 98 L298 74 L318 84" stroke="#a47cff"/>
+          <g stroke-opacity=".25"><path d="M20 122 L90 122 M240 122 L310 122 M36 136 L76 136 M254 136 L294 136"/></g>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="sub mono">GENERATIVE SYNTHESIZER</div>
+        <h3>TIDEGLASS</h3>
+        <p>ブラウザ版 TIDEGLASS を Electron でパッケージしたデスクトップ版。独立したウィンドウで、波形スキャンと再合成のシンセと、4トラックのジェネレーティブ・ポリシーケンサーを鳴らせます。MIDIクロックの入出力に対応し、F11 で全画面表示になります。AppImage 形式で、ダウンロードしてすぐに起動できます。</p>
+        <div class="chips"><span class="chip">Electron</span><span class="chip">Web MIDI</span><span class="chip">4トラック・シーケンサー</span><span class="chip">全画面対応</span><span class="chip">AppImage</span></div>
+        <div class="foot">
+          <a class="main" href="https://github.com/plantssystem/TIDEGLASS/releases/download/v1.0/TIDEGLASS-1.0.0-x86_64.AppImage">ダウンロード (AppImage) ↓</a>
+          <a href="https://github.com/plantssystem/TIDEGLASS/releases" target="_blank" rel="noopener">Releases</a>
+        </div>
+      </div>
+    </article>
   </div>
-  <div class="note reveal"><b>インストールについて:</b> AppImage は、ダウンロード後に実行権限を付けて起動してください(<code>chmod +x SYSTEM-83-1.0.0.AppImage</code> → <code>./SYSTEM-83-1.0.0.AppImage</code>。KHAOS・TENDRIL・LeafLooper・AMBIENTWS も同じ手順です)。VST は <code>tar.gz</code> を展開し、<code>~/.vst3/</code>・<code>~/.clap/</code>・<code>~/.lv2/</code> のいずれかにコピーしてください。</div>
+  <div class="note reveal"><b>インストールについて:</b> AppImage は、ダウンロード後に実行権限を付けて起動してください(<code>chmod +x SYSTEM-83-1.0.0.AppImage</code> → <code>./SYSTEM-83-1.0.0.AppImage</code>。KHAOS・TENDRIL・LeafLooper・AMBIENTWS・TIDEGLASS も同じ手順です)。VST は <code>tar.gz</code> を展開し、<code>~/.vst3/</code>・<code>~/.clap/</code>・<code>~/.lv2/</code> のいずれかにコピーしてください。</div>
 </section>
 
 <!-- ================= VIDEO ================= -->
@@ -1026,7 +1049,7 @@ footer a:hover{color:var(--accent)}
       <ul>
         <li><b>Browser</b><span>12 apps</span></li>
         <li><b>PS Vita</b><span>9 apps</span></li>
-        <li><b>Linux</b><span>8 apps / VST</span></li>
+        <li><b>Linux</b><span>9 apps / VST</span></li>
       </ul>
     </div>
   </div>
